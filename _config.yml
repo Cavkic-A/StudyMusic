@@ -1,0 +1,207 @@
+title: StudyMusic
+theme: just-the-docs
+url: https://cavkic-a.github.io/StudyMusic
+
+nav:
+  - title: Start
+    url: /
+
+  - title: Grundlagen
+    children:
+      - title: Das Notensystem
+        url: /grundlagen/notensystem
+      - title: Die Tonhöhe
+        url: /grundlagen/tonhoehe
+      - title: Notenschlüssel
+        url: /grundlagen/notenschluessel
+      - title: Der Takt
+        url: /grundlagen/takt
+      - title: Noten- und Pausenwerte
+        url: /grundlagen/noten-pausenwerte
+      - title: Artikulationen
+        url: /grundlagen/artikulationen
+      - title: Dynamiken
+        url: /grundlagen/dynamiken
+      - title: Tempi
+        url: /grundlagen/tempi
+      - title: Repetitionen
+        url: /grundlagen/repetitionen
+      - title: Notationsregeln
+        url: /grundlagen/notationsregeln
+
+  - title: Harmonielehre
+    children:
+      - title: Intervalle
+        url: /harmonielehre/intervalle
+      - title: Tonarten und Tonleitern
+        url: /harmonielehre/tonarten-tonleitern
+      - title: Stufentheorie
+        url: /harmonielehre/stufentheorie
+      - title: Umkehrungen
+        url: /harmonielehre/umkehrungen
+      - title: Kadenzen
+        url: /harmonielehre/kadenzen
+      - title: Vorhaltsakkorde
+        url: /harmonielehre/vorhaltsakkorde
+      - title: Dominant-Septakkord
+        url: /harmonielehre/dominant-septakkord
+      - title: Sixte-Ajoutée
+        url: /harmonielehre/sixte-ajoutee
+      - title: Septakkorde
+        url: /harmonielehre/septakkorde
+      - title: Neapolitaner
+        url: /harmonielehre/neapolitaner
+      - title: Dominantseptnonenakkorde
+        url: /harmonielehre/dominantseptnonenakkorde
+      - title: Tristan-Akkord
+        url: /harmonielehre/tristan-akkord
+      - title: Der Vorhalt
+        url: /harmonielehre/vorhalt
+      - title: Wechsel- und Durchgangsnoten
+        url: /harmonielehre/wechsel-durchgang
+      - title: Antizipation
+        url: /harmonielehre/antizipation
+      - title: Orgelpunkt
+        url: /harmonielehre/orgelpunkt
+      - title: Modulationen
+        url: /harmonielehre/modulationen
+      - title: Der Generalbass
+        url: /harmonielehre/generalbass
+      - title: Die Funktionstheorie
+        url: /harmonielehre/funktionstheorie
+
+  - title: Formenlehre
+    children:
+      - title: Die Periode
+        url: /formenlehre/periode
+      - title: Die Liedform
+        url: /formenlehre/liedform
+      - title: Die mehrsätzige Komposition
+        url: /formenlehre/mehrsaetzige-komposition
+      - title: Die Suite
+        url: /formenlehre/suite
+
+  - title: Kontrapunktik
+    children:
+      - title: Die Gattungen im strengen Satz
+        children:
+          - title: Der einstimmige strenge Satz
+            url: /kontrapunktik/gattungen/einstimmig
+          - title: Der zweistimmige strenge Satz
+            children:
+              - title: Note gegen Note
+                url: /kontrapunktik/gattungen/zweistimmig/note-gegen-note
+              - title: Zwei Noten gegen eine
+                url: /kontrapunktik/gattungen/zweistimmig/zwei-gegen-eine
+              - title: Drei Noten gegen eine
+                url: /kontrapunktik/gattungen/zweistimmig/drei-gegen-eine
+              - title: Vier und sechs Noten gegen eine
+                url: /kontrapunktik/gattungen/zweistimmig/vier-sechs-gegen-eine
+              - title: Bindungen im Kontrapunkt
+                url: /kontrapunktik/gattungen/zweistimmig/bindungen
+          - title: Der dreistimmige strenge Satz
+            children:
+              - title: Grundlagen
+                url: /kontrapunktik/gattungen/dreistimmig/grundlagen
+              - title: Bindungen im dreistimmigen Satz
+                url: /kontrapunktik/gattungen/dreistimmig/bindungen
+          - title: Der vierstimmige Satz
+            url: /kontrapunktik/gattungen/vierstimmig
+          - title: Freiheiten
+            url: /kontrapunktik/gattungen/freiheiten
+
+      - title: Die Imitation im strengen Satz
+        children:
+          - title: Zweistimmige Imitation
+            url: /kontrapunktik/imitation/zweistimmig
+          - title: Tonale Imitation
+            url: /kontrapunktik/imitation/tonal
+          - title: Dreistimmige Imitation
+            url: /kontrapunktik/imitation/dreistimmig
+          - title: Vierstimmige Imitation
+            url: /kontrapunktik/imitation/vierstimmig
+          - title: Besondere Arten der Imitation
+            url: /kontrapunktik/imitation/besondere
+          - title: Freiheiten der Imitation
+            url: /kontrapunktik/imitation/freiheiten
+
+      - title: Die Lehre der Fuge
+        children:
+          - title: Zweistimmige Fuge
+            url: /kontrapunktik/fuge/zweistimmig
+          - title: Dreistimmige Fuge
+            url: /kontrapunktik/fuge/dreistimmig
+          - title: Vierstimmige Fuge
+            url: /kontrapunktik/fuge/vierstimmig
+
+      - title: Der doppelte / mehrfache Kontrapunkt
+        children:
+          - title: Umkehrungsfähige Kontrapunkte
+            children:
+              - title: Doppelter Kontrapunkt in der Oktave
+                url: /kontrapunktik/doppelter/oktave
+              - title: Dreifacher Kontrapunkt in der Oktave
+                url: /kontrapunktik/doppelter/dreifach-oktave
+              - title: Vierfacher Kontrapunkt in der Oktave
+                url: /kontrapunktik/doppelter/vierfach-oktave
+              - title: Doppelte Kontrapunkte in anderen Intervallen
+                url: /kontrapunktik/doppelter/andere-intervalle
+          - title: Der doppelte Kontrapunkt in der Fuge
+            children:
+              - title: In der einfachen Fuge
+                url: /kontrapunktik/doppelter-fuge/einfache
+              - title: Andere Intervalle
+                url: /kontrapunktik/doppelter-fuge/andere-intervalle
+              - title: Zweistimmige Doppelfuge
+                url: /kontrapunktik/doppelter-fuge/zweistimmig
+              - title: Dreistimmige Doppelfuge
+                url: /kontrapunktik/doppelter-fuge/dreistimmig
+              - title: Vierstimmige Doppelfuge
+                url: /kontrapunktik/doppelter-fuge/vierstimmig
+              - title: Dreifache (Tripel-)Fuge
+                url: /kontrapunktik/doppelter-fuge/tripel
+              - title: Vierfache (Quadrupel-)Fuge
+                url: /kontrapunktik/doppelter-fuge/quadrupel
+
+      - title: Die Lehre des Kanons
+        children:
+          - title: Zweistimmiger Kanon
+            url: /kontrapunktik/kanon/zweistimmig
+          - title: Dreistimmiger Kanon
+            url: /kontrapunktik/kanon/dreistimmig
+          - title: Vierstimmiger Kanon
+            url: /kontrapunktik/kanon/vierstimmig
+          - title: Künstliche Kanons
+            url: /kontrapunktik/kanon/kuenstlich
+
+  - title: Werkanalyse
+    children:
+      - title: Mozart KV 550 – 1. Satz
+        url: /werkanalyse/kv550-1
+      - title: Mozart KV 550 – 2. Satz
+        url: /werkanalyse/kv550-2
+      - title: Mozart KV 550 – 3. Satz
+        url: /werkanalyse/kv550-3
+      - title: Mozart KV 550 – 4. Satz
+        url: /werkanalyse/kv550-4
+
+  - title: Musikgeschichte
+    children:
+      - title: Mittelalter / Renaissance
+        url: /musikgeschichte/mittelalter-renaissance
+      - title: Barock
+        url: /musikgeschichte/barock
+      - title: Klassik
+        url: /musikgeschichte/klassik
+      - title: Romantik
+        url: /musikgeschichte/romantik
+      - title: Moderne
+        url: /musikgeschichte/moderne
+
+  - title: MuseScore
+    url: /musescore/index
+
+  - title: Anhang
+    children:
+      - title: Glossar
+        url: /anhang/glossar
