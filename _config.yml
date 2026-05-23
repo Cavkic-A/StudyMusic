@@ -8,8 +8,8 @@ nav:
 
   - title: Grundlagen
     children:
-      - title: Das Notensystem
-        url: /grundlagen/notensystem
+      - title: Die Noten
+        url: /grundlagen/noten
       - title: Die Tonhöhe
         url: /grundlagen/tonhoehe
       - title: Notenschlüssel
